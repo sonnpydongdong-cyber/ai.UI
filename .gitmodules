@@ -1,0 +1,3 @@
+[submodule "ai-website-cloner-template"]
+	path = ai-website-cloner-template
+	url = https://github.com/JCodesMore/ai-website-cloner-template.git
